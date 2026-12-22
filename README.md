@@ -40,9 +40,9 @@ During an alert the firmware streams a 16-point sine table through the R-2R ladd
 
 <img width="1291" height="612" alt="img88" src="https://github.com/user-attachments/assets/aa9f85e0-e0ad-4921-b952-3ae2e09651d5" />
 
-<img width="1291" height="556" alt="img98" src="https://github.com/user-attachments/assets/6e2f45cd-e822-4e60-88b3-c7b289af8fd4" />
-
 <img width="1333" height="824" alt="img96" src="https://github.com/user-attachments/assets/c69cc26c-b780-4ceb-89f1-7c7cfc467d44" />
+
+<img width="1291" height="556" alt="img98" src="https://github.com/user-attachments/assets/6e2f45cd-e822-4e60-88b3-c7b289af8fd4" />
 
 ## Firmware
 
