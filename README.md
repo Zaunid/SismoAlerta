@@ -57,7 +57,7 @@ Arduino IDE, with the `DFRobot\_BMI160` and `TFT\_eSPI` libraries. The display p
 |Reported response time|under 200 ms from the start of sustained motion|
 |STA/LTA trigger threshold|2.00 above the learned noise level|
 |R-2R resolution|8 bits, 256 levels|
-|SPI display clock|27 MHz|
+|SPI display clock|27 MHz |
 |Samples lost in sustained tests|none observed|
 
 The confirmation counter discarded isolated knocks on the work table, and the R-2R output was checked with a multimeter against the expected voltages.
